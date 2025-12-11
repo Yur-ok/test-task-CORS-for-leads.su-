@@ -13,7 +13,7 @@ down: ## остановить и удалить контейнер
 logs: ## показать логи
 	docker-compose logs -f nginx
 
-reload: ## перезапустить nginx (пересобрать cors-конфиг из .env)
+reload: ## перезапустить nginx 
 	docker-compose restart nginx
 
 shell: ## открыть консоль nginx
